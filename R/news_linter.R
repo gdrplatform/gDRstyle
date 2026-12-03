@@ -217,24 +217,24 @@ lintVersionConsistency <- function(pkg_dir = ".") {
   hdr <- if (length(hdr) == 0L) "" else hdr[[1L]]
   m <- regmatches(hdr, regexec("^## (\\S+) (\\S+) - (\\S+)$", hdr))[[1L]]
 
-  violations <- list()
-  add <- function(msg) violations[[length(violations) + 1L]] <<- list(msg = msg)
+  msgs <- character()
   if (length(m) != 4L) {
-    add(sprintf(
+    msgs <- c(msgs, sprintf(
       "top NEWS.md header '%s' is not '## <Pkg> <version> - <date>'", hdr))
   } else {
     if (!is.na(desc_pkg) && m[[2L]] != desc_pkg) {
-      add(sprintf("NEWS.md package '%s' != DESCRIPTION Package '%s'",
-                  m[[2L]], desc_pkg))
+      msgs <- c(msgs, sprintf("NEWS.md package '%s' != DESCRIPTION Package '%s'",
+                              m[[2L]], desc_pkg))
     }
     if (!is.na(desc_ver) && m[[3L]] != desc_ver) {
-      add(sprintf("NEWS.md version '%s' != DESCRIPTION Version '%s'",
-                  m[[3L]], desc_ver))
+      msgs <- c(msgs, sprintf("NEWS.md version '%s' != DESCRIPTION Version '%s'",
+                              m[[3L]], desc_ver))
     }
     if (!is.na(desc_date) && m[[4L]] != desc_date) {
-      add(sprintf("NEWS.md date '%s' != DESCRIPTION Date '%s'",
-                  m[[4L]], desc_date))
+      msgs <- c(msgs, sprintf("NEWS.md date '%s' != DESCRIPTION Date '%s'",
+                              m[[4L]], desc_date))
     }
   }
+  violations <- lapply(msgs, function(msg) list(msg = msg))
   .stop_on_violations(violations, "Version consistency violations")
 }

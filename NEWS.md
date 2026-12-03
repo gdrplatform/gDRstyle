@@ -1,3 +1,6 @@
+## gDRstyle 1.13.2 - 2026-12-03
+* replace the `<<-` closure in `lintVersionConsistency()`, which lintr 3.4.0 flags
+
 ## gDRstyle 1.13.1 - 2026-11-24
 * synchronize Bioconductor and GitHub versioning
 * restore the test package version to 1.0, which the Bioconductor git server rejected as 1.0.0
@@ -213,4 +216,5 @@
 
 ## gDRstyle 0.1.3.9 - 2023-01-05
 * the note test is stricter
+
 
