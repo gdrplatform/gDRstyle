@@ -33,7 +33,7 @@ installLocalPackage(system.file(
 package = "gDRstyle", "tst_pkgs", "dummy_pkg"
 ))
 #> ── R CMD build ─────────────────────────────────────────────────────────────────
-#> * checking for file ‘/tmp/RtmpoyjymF/file1c28699ecf66/dummy_pkg/DESCRIPTION’ ... OK
+#> * checking for file ‘/tmp/RtmpZcPI8Q/file1eb0356254f/dummy_pkg/DESCRIPTION’ ... OK
 #> * preparing ‘fakePkg’:
 #> * checking DESCRIPTION meta-information ... OK
 #> * checking for LF line-endings in source and make files and shell scripts
@@ -41,6 +41,6 @@ package = "gDRstyle", "tst_pkgs", "dummy_pkg"
 #> Removed empty directory ‘fakePkg/tests/testthat/_snaps’
 #> * building ‘fakePkg_1.0.tar.gz’
 #> 
-#> Installing package into ‘/tmp/RtmpoyjymF/temp_libpath1c2836f193fa’
+#> Installing package into ‘/tmp/RtmpZcPI8Q/temp_libpath1eb05fade696’
 #> (as ‘lib’ is unspecified)
 ```

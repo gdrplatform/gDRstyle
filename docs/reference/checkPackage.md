@@ -90,16 +90,16 @@ checkPackage(
   fail_on = "error"
 )
 #> Lint
-#> ##------ Tue Nov 24 10:14:58 2026 ------##
-#> Linting file: /tmp/RtmpoyjymF/temp_libpath1c2836f193fa/gDRstyle/tst_pkgs/dummy_pkg/R/test.R
-#> Linting file: /tmp/RtmpoyjymF/temp_libpath1c2836f193fa/gDRstyle/tst_pkgs/dummy_pkg/tests/testthat.R
-#> Linting file: /tmp/RtmpoyjymF/temp_libpath1c2836f193fa/gDRstyle/tst_pkgs/dummy_pkg/tests/testthat/test-pkg.R
+#> ##------ Fri Dec  4 13:51:43 2026 ------##
+#> Linting file: /tmp/RtmpZcPI8Q/temp_libpath1eb05fade696/gDRstyle/tst_pkgs/dummy_pkg/R/test.R
+#> Linting file: /tmp/RtmpZcPI8Q/temp_libpath1eb05fade696/gDRstyle/tst_pkgs/dummy_pkg/tests/testthat.R
+#> Linting file: /tmp/RtmpZcPI8Q/temp_libpath1eb05fade696/gDRstyle/tst_pkgs/dummy_pkg/tests/testthat/test-pkg.R
 #> All files OK!
 #> NEWS.md OK!
 #> Ticket reference violations: OK!
 #> Version consistency violations: OK!
 #> Tests
-#> ##------ Tue Nov 24 10:14:58 2026 ------##
+#> ##------ Fri Dec  4 13:51:43 2026 ------##
 #> ✔ | F W  S  OK | Context
 #> 
 #> ⠏ |          0 | pkg                                                            
@@ -123,7 +123,7 @@ checkPackage(
 #> Reading man/tstCharLimitLintr.Rd
 #> Writing `reference/tstCharLimitLintr.html`
 #> Check
-#> ##------ Tue Nov 24 10:14:59 2026 ------##
+#> ##------ Fri Dec  4 13:51:44 2026 ------##
 #> ── R CMD build ─────────────────────────────────────────────────────────────────
 #> pdflatex not found! Not building PDF manual.
 #> * checking for file ‘.../DESCRIPTION’ ... OK
@@ -135,7 +135,7 @@ checkPackage(
 #> * building ‘fakePkg_1.0.tar.gz’
 #> 
 #> ── R CMD check ─────────────────────────────────────────────────────────────────
-#> * using log directory ‘/tmp/RtmpoyjymF/file1c287cb3bd39/fakePkg.Rcheck’
+#> * using log directory ‘/tmp/RtmpZcPI8Q/file1eb06504bb37/fakePkg.Rcheck’
 #> * using R version 4.6.2 (2026-10-29)
 #> * using platform: x86_64-pc-linux-gnu
 #> * R was compiled by
@@ -143,7 +143,7 @@ checkPackage(
 #>     GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
 #> * running under: Ubuntu 26.04.1 LTS
 #> * using session charset: UTF-8
-#> * current time: 2026-11-24 10:15:00 UTC
+#> * current time: 2026-12-04 13:51:45 UTC
 #> * using options ‘--no-tests --no-manual’
 #> * checking for file ‘fakePkg/DESCRIPTION’ ... OK
 #> * checking extension type ... Package
@@ -196,8 +196,8 @@ checkPackage(
 #> 
 #> Status: 1 NOTE
 #> See
-#>   ‘/tmp/RtmpoyjymF/file1c287cb3bd39/fakePkg.Rcheck/00check.log’
+#>   ‘/tmp/RtmpZcPI8Q/file1eb06504bb37/fakePkg.Rcheck/00check.log’
 #> for details.
 #> Finished
-#> ##------ Tue Nov 24 10:15:07 2026 ------##
+#> ##------ Fri Dec  4 13:51:51 2026 ------##
 ```

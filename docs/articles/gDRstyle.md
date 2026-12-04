@@ -59,17 +59,17 @@ sessionInfo()
     ## [1] stats     graphics  grDevices utils     datasets  methods   base     
     ## 
     ## other attached packages:
-    ## [1] gDRstyle_1.13.1  BiocStyle_2.41.0
+    ## [1] gDRstyle_1.13.2  BiocStyle_2.43.0
     ## 
     ## loaded via a namespace (and not attached):
     ##  [1] cli_3.6.6           knitr_1.52          rlang_1.3.0        
-    ##  [4] xfun_0.62           rex_1.2.2           otel_0.3.0         
+    ##  [4] xfun_0.63           rex_1.2.2           otel_0.3.0         
     ##  [7] textshaping_1.1.0   data.table_1.18.6.1 jsonlite_2.0.0     
     ## [10] glue_1.8.1          htmltools_0.5.9     ragg_1.5.2         
     ## [13] sass_0.5.0          rmarkdown_2.32      evaluate_1.0.5     
     ## [16] jquerylib_0.1.4     fastmap_1.2.0       yaml_2.3.12        
     ## [19] lifecycle_1.0.5     bookdown_0.48       BiocManager_1.30.27
     ## [22] compiler_4.6.2      lintr_3.4.0         fs_2.1.0           
-    ## [25] systemfonts_1.3.4   digest_0.6.39       R6_2.6.1           
+    ## [25] systemfonts_1.3.5   digest_0.6.39       R6_2.6.1           
     ## [28] bslib_0.12.0        tools_4.6.2         xml2_1.6.0         
     ## [31] pkgdown_2.2.1       cachem_1.1.0        desc_1.4.3
