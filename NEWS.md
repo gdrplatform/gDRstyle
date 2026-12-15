@@ -1,3 +1,6 @@
+## gDRstyle 1.13.3 - 2026-12-15
+* remove the unused Dockerfile, which took a GitHub token as a build argument
+
 ## gDRstyle 1.13.2 - 2026-12-03
 * replace the `<<-` closure in `lintVersionConsistency()`, which lintr 3.4.0 flags
 
@@ -216,4 +219,5 @@
 
 ## gDRstyle 0.1.3.9 - 2023-01-05
 * the note test is stricter
+
 
