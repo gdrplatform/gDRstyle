@@ -1,5 +1,10 @@
 # Changelog
 
+## gDRstyle 1.13.3 - 2026-12-15
+
+- remove the unused Dockerfile, which took a GitHub token as a build
+  argument
+
 ## gDRstyle 1.13.2 - 2026-12-03
 
 - replace the `<<-` closure in
